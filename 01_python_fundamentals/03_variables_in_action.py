@@ -31,3 +31,6 @@ print(meal_total)
 drinks_total=25
 
 print(meal_total)
+
+#no actualiza porque tenia que hacerse sin declarar la variable de nuevo en el paso 5, tenias que jjsut modify el code de la linea 25 que si pasando de 30 a 25,s in declarar, 
+#porque si no, no actualiza con el valor nuevo ya que la declaracion del valor de la variable meal_total sucedio antes de asignar el value nuevo a drinks_total
